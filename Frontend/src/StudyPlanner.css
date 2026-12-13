@@ -1,0 +1,360 @@
+.studyLayout {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    overflow: hidden;
+}
+
+.studyFormPanel {
+    border-right: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    padding: 18px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: left;
+}
+
+.studyFormPanel h3,
+.savedPlansSidebar h4 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.studyForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.studyField {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.studyField label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.studyField input,
+.studyField textarea,
+.studyField select {
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    outline: none;
+    font-family: inherit;
+}
+
+.studyField input:focus,
+.studyField textarea:focus,
+.studyField select:focus {
+    border-color: #339cff;
+}
+
+.studyRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.studyPrimaryBtn {
+    background: #339cff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.studyPrimaryBtn:hover:not(:disabled) {
+    background: #228be6;
+}
+
+.studyPrimaryBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.studySecondaryBtn {
+    background: var(--bg-input);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 0.88rem;
+    cursor: pointer;
+}
+
+.savedPlansSidebar {
+    border-top: 1px solid var(--border-color);
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.studyMuted {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.savedPlanList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.savedPlanChip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    cursor: pointer;
+}
+
+.savedPlanChip.selected {
+    border-color: #339cff;
+    background: rgba(51, 156, 255, 0.14);
+}
+
+.savedPlanChipInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.savedPlanChipInfo strong {
+    font-size: 0.86rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.savedPlanChipInfo span {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.chipDeleteBtn {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 4px;
+}
+
+.chipDeleteBtn:hover {
+    color: #f87171;
+}
+
+.studyContentPanel {
+    padding: 20px 24px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.planDisplay {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.planTopCard {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.planTag {
+    display: inline-block;
+    font-size: 0.74rem;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: rgba(51, 156, 255, 0.16);
+    color: #339cff;
+    margin-bottom: 6px;
+}
+
+.planTopCard h3 {
+    margin: 0 0 6px;
+    font-size: 1.2rem;
+}
+
+.planOverview {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.planMetaChips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.planMetaChips span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    padding: 4px 10px;
+    border-radius: 14px;
+}
+
+.planPreviewActions {
+    display: flex;
+    gap: 8px;
+}
+
+.progressBlock {
+    margin-top: 14px;
+}
+
+.progressHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.84rem;
+    margin-bottom: 6px;
+}
+
+.progressTrack {
+    height: 10px;
+    width: 100%;
+    border-radius: 6px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background: #22c55e;
+    transition: width 0.25s ease;
+}
+
+.planDaysList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.dayCard {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.dayCardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 10px;
+}
+
+.dayCardHeader span {
+    font-size: 0.82rem;
+    color: #339cff;
+}
+
+.dayTasks {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.taskRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+}
+
+.taskRow.interactive {
+    cursor: pointer;
+}
+
+.taskRow.interactive input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: #22c55e;
+    cursor: pointer;
+}
+
+.taskRow.completed .taskText strong {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.taskText {
+    flex: 1;
+}
+
+.taskText strong {
+    font-size: 0.9rem;
+    display: block;
+}
+
+.taskText p {
+    margin: 3px 0 0;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.taskDuration {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    .studyLayout {
+        grid-template-columns: 1fr;
+        overflow-y: auto;
+    }
+    .studyFormPanel {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        overflow-y: visible;
+    }
+    .studyContentPanel {
+        overflow-y: visible;
+    }
+}

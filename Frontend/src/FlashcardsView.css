@@ -1,0 +1,300 @@
+.flashcardsWorkspace {
+    flex: 1;
+    overflow-y: auto;
+    padding: 18px 24px 28px;
+}
+
+.reviewQueueContainer {
+    max-width: 680px;
+    margin: 12px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.queueMetaBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.88rem;
+}
+
+.diffBadge {
+    text-transform: capitalize;
+    font-size: 0.76rem;
+    padding: 3px 9px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.diff-easy {
+    background: rgba(34, 197, 94, 0.16);
+    color: #22c55e;
+}
+
+.diff-medium {
+    background: rgba(234, 179, 8, 0.16);
+    color: #eab308;
+}
+
+.diff-hard {
+    background: rgba(239, 68, 68, 0.16);
+    color: #f87171;
+}
+
+.flashcardFlipStage {
+    min-height: 250px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.15s;
+}
+
+.flashcardFlipStage:hover {
+    border-color: #339cff;
+}
+
+.flashcardFlipStage.flipped {
+    border-color: #22c55e;
+    background: rgba(34, 197, 94, 0.06);
+}
+
+.flashcardFace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    width: 100%;
+}
+
+.cardSideLabel {
+    font-size: 0.74rem;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.cardMainText {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.55;
+}
+
+.hintRow {
+    margin-top: 6px;
+}
+
+.hintText {
+    font-size: 0.86rem;
+    color: #eab308;
+}
+
+.ratingControlsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+@media (max-width: 540px) {
+    .ratingControlsRow {
+        grid-template-columns: 1fr;
+    }
+}
+
+.rateBtn {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.rateHard:hover:not(:disabled) {
+    border-color: #ef4444;
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.rateMedium:hover:not(:disabled) {
+    border-color: #eab308;
+    background: rgba(234, 179, 8, 0.15);
+}
+
+.rateEasy:hover:not(:disabled) {
+    border-color: #22c55e;
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.flashcardGenSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.flashcardGenForm {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    align-items: end;
+}
+
+.genFieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.genFieldGroup label {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.genFieldGroup select,
+.genFieldGroup input {
+    padding: 9px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+}
+
+.previewDeckHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.previewDeckHeader h3 {
+    margin: 0;
+}
+
+.previewCardsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.previewCardItem {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.88rem;
+}
+
+.previewCardItem p {
+    margin: 0;
+}
+
+.previewAns {
+    color: var(--text-muted);
+}
+
+.previewCardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.deckOverviewGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    text-align: left;
+}
+
+@media (max-width: 900px) {
+    .deckOverviewGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.deckList,
+.historyLogList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.deckCardRow {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.deckCardMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.deckQ {
+    margin: 0 0 4px;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.deckA {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.86rem;
+}
+
+.historyLogItem {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.85rem;
+}
+
+.historyLogItem p {
+    margin: 6px 0 0;
+}
+
+.historyLogTop {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.mutedInfoText {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}

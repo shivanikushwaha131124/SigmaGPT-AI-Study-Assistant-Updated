@@ -1,0 +1,8 @@
+{
+  "name": "SigmaGPT",
+  "description": "AI Chat and Study Assistant with multi-turn memory, PDF Q&A, One-Click Explain, Saved Answers, Study Plan Generator, Quiz Generator, and Motivation Corner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,50 @@
+:root,
+[data-theme="dark"] {
+    --bg-primary: #212121;
+    --bg-secondary: #171717;
+    --bg-hover: rgba(180, 180, 180, 0.1);
+    --bg-input: rgba(255, 255, 255, 0.05);
+    --bg-user-msg: #323232;
+    --text-primary: #ececec;
+    --text-muted: #b4b4b4;
+    --border-color: rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="light"] {
+    --bg-primary: #f7f7f8;
+    --bg-secondary: #ffffff;
+    --bg-hover: rgba(0, 0, 0, 0.06);
+    --bg-input: #ffffff;
+    --bg-user-msg: #e5e7eb;
+    --text-primary: #111827;
+    --text-muted: #6b7280;
+    --border-color: rgba(0, 0, 0, 0.12);
+}
+
+* {
+    color: var(--text-primary);
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-primary);
+}
+
+.app {
+    background-color: var(--bg-primary);
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.lazyViewFallback {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}

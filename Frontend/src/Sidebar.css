@@ -1,0 +1,221 @@
+.sidebar {
+    background-color: var(--bg-secondary);
+    color: var(--text-muted);
+    height: 100vh;
+    width: 300px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid var(--border-color);
+}
+
+.newChatBtn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 10px 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    color: var(--text-primary);
+}
+
+.newChatBtn:hover {
+    background-color: var(--bg-hover);
+}
+
+.logo {
+    height: 25px;
+    width: 25px;
+    background-color: #fff;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebarNavSection {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 2px 10px 8px;
+}
+
+.sidebarNavBtn {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-primary);
+    cursor: pointer;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.sidebarNavBtn span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidebarNavBtn:hover {
+    background-color: var(--bg-hover);
+}
+
+.sidebarNavBtn.activeNavBtn {
+    background-color: rgba(51, 156, 255, 0.14);
+    border-color: rgba(51, 156, 255, 0.4);
+}
+
+.motivationNavBtn i {
+    color: #ef4444;
+}
+
+.navCount {
+    font-size: 0.74rem;
+    padding: 1px 7px;
+    border-radius: 10px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+}
+
+.sidebarSearch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 10px 8px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+}
+
+.sidebarSearch input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    width: 100%;
+}
+
+.history {
+    margin: 4px 10px;
+    padding: 0;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.history li {
+    list-style-type: none;
+    cursor: pointer;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--text-primary);
+}
+
+.history li:hover {
+    background-color: var(--bg-hover);
+}
+
+.threadTitle {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1;
+}
+
+.renameInput {
+    flex: 1;
+    background: var(--bg-primary);
+    border: 1px solid #339cff;
+    border-radius: 4px;
+    padding: 2px 6px;
+    color: var(--text-primary);
+    font-size: 13px;
+    outline: none;
+}
+
+.threadActions {
+    display: flex;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.history li:hover .threadActions {
+    opacity: 1;
+}
+
+.threadActions i {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.threadActions .fa-trash:hover {
+    color: #f87171;
+}
+
+.threadActions .fa-pen:hover {
+    color: #339cff;
+}
+
+.highlighted {
+    background-color: var(--bg-hover);
+    border-radius: 8px;
+}
+
+.sidebarFooter {
+    padding: 10px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.exportBtn {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-primary);
+    cursor: pointer;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.exportBtn:hover:not(:disabled) {
+    background-color: var(--bg-hover);
+}
+
+.exportBtn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.sign {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.sign p {
+    margin: 2px 0;
+}

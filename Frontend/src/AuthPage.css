@@ -1,0 +1,117 @@
+.authContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--bg-primary, #212121);
+    color: var(--text-primary, #ececec);
+    padding: 20px;
+}
+
+.authCard {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--bg-secondary, #171717);
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.15));
+    border-radius: 14px;
+    padding: 32px 28px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.authHeader {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.authHeader h1 {
+    font-size: 1.8rem;
+    margin: 0 0 8px 0;
+}
+
+.authHeader p {
+    font-size: 0.9rem;
+    color: var(--text-muted, #b4b4b4);
+    margin: 0;
+}
+
+.authError {
+    background-color: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.5);
+    color: #f87171;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.authForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.authField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.authField label {
+    font-size: 0.85rem;
+    color: var(--text-muted, #b4b4b4);
+}
+
+.authField input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.2));
+    background-color: var(--bg-input, rgba(255, 255, 255, 0.05));
+    color: var(--text-primary, #ececec);
+    font-size: 0.95rem;
+}
+
+.authField input:focus {
+    outline: none;
+    border-color: #339cff;
+}
+
+.authSubmitBtn {
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #339cff;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.authSubmitBtn:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+.authSubmitBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.authSwitch {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--text-muted, #b4b4b4);
+}
+
+.authSwitch span {
+    color: #339cff;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.authSwitch span:hover {
+    text-decoration: underline;
+}

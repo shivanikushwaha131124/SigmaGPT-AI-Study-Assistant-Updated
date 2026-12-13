@@ -1,0 +1,143 @@
+.newChatHeading {
+    margin-top: 15vh;
+    font-size: 1.8rem;
+    color: var(--text-primary);
+}
+
+.chats {
+    max-width: 760px;
+    width: 100%;
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.5rem 1.5rem 1rem;
+}
+
+.userDiv {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.95rem;
+    margin-bottom: 14px;
+}
+
+.gptDiv {
+    text-align: left;
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.gptContent {
+    width: 100%;
+    line-height: 1.6;
+}
+
+.userMessage {
+    background-color: var(--bg-user-msg);
+    color: var(--text-primary);
+    padding: 10px 16px;
+    border-radius: 14px;
+    max-width: 75%;
+    text-align: left;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.chatUserImage {
+    max-width: 240px;
+    max-height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid var(--border-color);
+}
+
+.chatImageTag {
+    font-size: 0.78rem;
+    color: #339cff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.speakBtn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.speakBtn:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+}
+
+.msgToolRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.bookmarkBtn.bookmarked {
+    color: #339cff;
+    border-color: rgba(51, 156, 255, 0.5);
+    background: rgba(51, 156, 255, 0.12);
+}
+
+.explainActionsBar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.explainActionBtn {
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s ease;
+}
+
+.explainActionBtn:hover:not(:disabled) {
+    color: var(--text-primary);
+    border-color: #339cff;
+    background: rgba(51, 156, 255, 0.1);
+}
+
+.explainActionBtn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.socraticActionBtn {
+    border-color: rgba(139, 92, 246, 0.45);
+    color: var(--text-primary);
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.socraticActionBtn:hover:not(:disabled) {
+    border-color: #8b5cf6;
+    background: rgba(139, 92, 246, 0.2);
+}
+
+pre {
+    border-radius: 10px !important;
+    overflow-x: auto;
+}

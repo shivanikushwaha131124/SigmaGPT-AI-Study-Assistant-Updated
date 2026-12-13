@@ -1,0 +1,359 @@
+.interviewWorkspace {
+    flex: 1;
+    overflow-y: auto;
+    padding: 18px 24px 28px;
+    text-align: left;
+}
+
+.interviewSetupGrid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+@media (max-width: 860px) {
+    .interviewSetupGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.interviewSetupCard,
+.interviewHistoryPanel,
+.interviewQuestionCard,
+.evaluationFeedbackCard,
+.interviewReportCard {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.interviewSetupCard h3,
+.interviewHistoryPanel h3 {
+    margin: 0;
+}
+
+.interviewSub {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.interviewField {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.interviewField label {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.interviewField select {
+    padding: 9px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-primary);
+}
+
+.subjectChipsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.subjectChip {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-primary);
+    cursor: pointer;
+    font-size: 0.84rem;
+}
+
+.subjectChip.selected {
+    border-color: #339cff;
+    background: rgba(51, 156, 255, 0.16);
+    font-weight: 600;
+}
+
+.interviewFormRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.interviewHistoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.interviewHistoryItem {
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 11px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.interviewHistoryItem:hover {
+    border-color: #339cff;
+}
+
+.interviewHistoryItem strong {
+    display: block;
+    font-size: 0.9rem;
+}
+
+.interviewHistoryItem span {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.interviewActiveLayout {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.interviewProgressBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+.interviewQHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.interviewQuestionText {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.55;
+    font-weight: 500;
+}
+
+.interviewAnswerBox {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 0.92rem;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.interviewActionRow {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.listeningBtn {
+    border-color: #ef4444 !important;
+    color: #ef4444 !important;
+}
+
+.evalHeaderRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.evalHeaderRow h4 {
+    margin: 0;
+}
+
+.evalScores {
+    display: flex;
+    gap: 8px;
+}
+
+.scoreChip {
+    font-size: 0.78rem;
+    padding: 3px 9px;
+    border-radius: 8px;
+    background: rgba(51, 156, 255, 0.14);
+    color: #339cff;
+    font-weight: 600;
+}
+
+.evalSubBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.missingChips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.missingConceptTag {
+    font-size: 0.78rem;
+    padding: 3px 9px;
+    border-radius: 8px;
+    background: rgba(239, 68, 68, 0.14);
+    color: #f87171;
+}
+
+.improvedAnsText {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.reportTopBanner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+.reportTopBanner h3,
+.reportTopBanner p {
+    margin: 0;
+}
+
+.reportTopBanner p {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    margin-top: 4px;
+}
+
+.reportOverallScore {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #22c55e;
+    text-align: right;
+}
+
+.reportOverallScore span {
+    display: block;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.reportMetricsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+@media (max-width: 600px) {
+    .reportMetricsRow {
+        grid-template-columns: 1fr;
+    }
+}
+
+.reportMetricBox {
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.reportMetricBox span {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.reportMetricBox strong {
+    font-size: 1.2rem;
+}
+
+.reportTwoCol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+@media (max-width: 680px) {
+    .reportTwoCol {
+        grid-template-columns: 1fr;
+    }
+}
+
+.reportSection {
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.reportSection h4 {
+    margin: 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reportSection p,
+.reportSection ul {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.reportSection ul {
+    padding-left: 18px;
+}
+
+.reportTurnsList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.reportTurnsList h4 {
+    margin: 4px 0 0;
+}
+
+.reportTurnItem {
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.turnAnsLine {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+}
